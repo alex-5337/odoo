@@ -1,0 +1,10 @@
+*.pyc
+*.pyo
+__pycache__/
+*.egg-info/
+.eggs/
+dist/
+build/
+*.log
+.DS_Store
+Thumbs.db
